@@ -1,0 +1,13 @@
+fastapi
+pydantic
+uvicorn
+
+numpy
+pandas
+openpyxl
+
+pypdf
+python-docx
+python-pptx
+
+openai
